@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.grahamreaper2222.buddyboardgame",
+      "sha256_cert_fingerprints": [
+        "82:BF:7B:51:43:70:73:7C:54:19:E3:51:F7:50:05:6F:1F:7C:BD:24:A8:84:75:2E:46:7D:22:24:52:BD:96:FC"
+      ]
+    }
+  }
+]
